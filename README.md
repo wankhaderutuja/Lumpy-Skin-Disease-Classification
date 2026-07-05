@@ -51,7 +51,7 @@ Lumpy-Skin-Disease-Classification/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Lumpy-Skin-Disease-Classification.git
+git clone https://github.com/wankhaderutuja/Lumpy-Skin-Disease-Classification.git
 ```
 
 Navigate to the project folder:
